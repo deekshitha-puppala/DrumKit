@@ -1,0 +1,16 @@
+# macOS system files
+.DS_Store
+__MACOSX/
+
+# VS Code settings
+.vscode/
+
+# Dist or build folders
+.dist/
+
+# Logs
+*.log
+
+# Thumbnail cache
+Thumbs.db
+ehthumbs.db
